@@ -16,10 +16,6 @@ What the project does
 4. It compares a certainty-equivalence adaptive controller with fixed-parameter
    and PID controllers in closed-loop simulations built from real shots.
 
-This repository holds only the code, data and models needed to run these
-experiments. The testing pipeline writes every result (CSV), figure (PNG) and
-table (CSV) to results/, figures/ and tables/.
-
 -------------------------------------------------------------------------------
 1. QUICK START
 -------------------------------------------------------------------------------
@@ -151,11 +147,10 @@ Trained models (committed, models/): see section 2. Load them with
 5. FILES TOUCHED
 -------------------------------------------------------------------------------
 All files below were written by me
-  README.txt, requirements.txt, Makefile, .gitignore
+  requirements.txt, Makefile, .gitignore
   scripts/run_training.sh, scripts/run_testing.sh
   scripts/01_build_dataset.py   ... scripts/08_shot_figures.py  (8 files)
   src/ipctrl/__init__.py, pipeline.py, plotstyle.py
-  src/ipctrl/data/{__init__,fairmast,splits,preprocess}.py
   src/ipctrl/eval/{__init__,windows,metrics}.py
   src/ipctrl/models/{__init__,common,baselines,circuit,adaptive_forecast}.py
   src/ipctrl/control/{__init__,adaptive,plant}.py
