@@ -114,7 +114,7 @@ Raw data source:
     normalisation statistics), downloaded unmodified into data/metadata/ from
         https://github.com/UKAEA-IBM-STFC-Fusion-FMs/tokamark  (src/ folder)
 
-Preprocessed data (committed, data/processed/<shot>.npz, about 336 MB):
+Preprocessed data (data/processed/<shot>.npz, about 336 MB):
   Each file holds the signals of one shot aligned on a 4 kHz grid:
     t, ip, ip_ref, sol_current, coil_current (+names), coil_voltage (+names),
     v_loop, power_nbi, ne_line, smoothed derivatives (dip_dt, dsol_dt,
@@ -124,7 +124,7 @@ Preprocessed data (committed, data/processed/<shot>.npz, about 336 MB):
   It is loaded with ipctrl.data.preprocess.load_processed(path). This is all
   that training and testing need.
 
-Trained models (committed, models/): see section 2. Load them with
+Trained models (models/): see section 2. Load them with
   ipctrl.pipeline.load_models(protocol) and load_gains().
 
 
