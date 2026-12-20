@@ -1,0 +1,70 @@
+quantity,value,ci_lo,ci_hi,source
+"Ip NRMSE Persistence (random, plasma)",0.1430058828745304,0.13561029838762684,0.15058847629490577,nrmse_per_shot (test)
+"Ip NRMSE ARX (random, plasma)",0.09065509022418362,0.08528762236978306,0.09629732727206787,nrmse_per_shot (test)
+"Ip NRMSE Transformer (random, plasma)",0.0644075840616002,0.059178085543085346,0.07102521549202016,nrmse_per_shot (test)
+"Ip NRMSE Heating+Profile (random, plasma)",0.0650745799159808,0.06067692046948735,0.07030689277073537,nrmse_per_shot (test)
+"Ip NRMSE Persistence (random, all)",0.28331736790142975,0.2620738193528113,0.30514083539300324,nrmse_per_shot (test)
+"Ip NRMSE ARX (random, all)",0.2293503376791626,0.20704687495248073,0.2518644773198345,nrmse_per_shot (test)
+"Ip NRMSE Transformer (random, all)",0.22225867771576704,0.19894105464852843,0.24737165491442564,nrmse_per_shot (test)
+"Ip NRMSE Heating+Profile (random, all)",0.2355993828235789,0.21111798621944083,0.26059521146612535,nrmse_per_shot (test)
+"Ip NRMSE Persistence (temporal, plasma)",0.12532367705307831,0.11972312767856909,0.13134854773840055,nrmse_per_shot (test)
+"Ip NRMSE ARX (temporal, plasma)",0.08803382332632215,0.08294523241575849,0.09378996581252444,nrmse_per_shot (test)
+"Ip NRMSE Transformer (temporal, plasma)",0.11012038957206427,0.10534834001319529,0.11480832641802892,nrmse_per_shot (test)
+"Ip NRMSE Heating+Profile (temporal, plasma)",0.0582704804564349,0.054852735578919794,0.06201454520379539,nrmse_per_shot (test)
+"Ip NRMSE Persistence (temporal, all)",0.25767150865412825,0.23647590789193296,0.27972153812531664,nrmse_per_shot (test)
+"Ip NRMSE ARX (temporal, all)",0.16605136029229392,0.1505137906368395,0.18200731562114408,nrmse_per_shot (test)
+"Ip NRMSE Transformer (temporal, all)",0.2165065989732881,0.19589025800491824,0.23809249663433307,nrmse_per_shot (test)
+"Ip NRMSE Heating+Profile (temporal, all)",0.21794727272094494,0.19460467407743343,0.24267754041897083,nrmse_per_shot (test)
+"Ip NRMSE ARX (random, plasma, M5)",0.10553276718556998,0.08543890575632508,0.12622164321434398,nrmse_per_shot (test)
+"Ip NRMSE ARX (random, plasma, M6)",0.09571048604781676,0.08909973789337536,0.10345395954089212,nrmse_per_shot (test)
+"Ip NRMSE ARX (random, plasma, M7)",0.09100034043544088,0.08102072542157948,0.10234423229538932,nrmse_per_shot (test)
+"Ip NRMSE ARX (random, plasma, M8)",0.07893521561675836,0.06900537385323766,0.08858996368930942,nrmse_per_shot (test)
+"Ip NRMSE ARX (random, plasma, M9)",0.0713782805123492,0.05506177722291451,0.09020953530122426,nrmse_per_shot (test)
+"Ip NRMSE ARX (temporal, plasma, M8)",0.0889312958848758,0.08245859165494109,0.09647686853711625,nrmse_per_shot (test)
+"Ip NRMSE ARX (temporal, plasma, M9)",0.08593972068969694,0.07868474584792316,0.09394390774514334,nrmse_per_shot (test)
+"Ip NRMSE Transformer (random, plasma, M5)",0.07404094435630441,0.05740096249241262,0.09075821549730101,nrmse_per_shot (test)
+"Ip NRMSE Transformer (random, plasma, M6)",0.06259697168477223,0.059612892255906005,0.06587728095127433,nrmse_per_shot (test)
+"Ip NRMSE Transformer (random, plasma, M7)",0.07129102694660547,0.05816893706011359,0.09146118876037443,nrmse_per_shot (test)
+"Ip NRMSE Transformer (random, plasma, M8)",0.057290640620166186,0.04858171854991868,0.06745365531245598,nrmse_per_shot (test)
+"Ip NRMSE Transformer (random, plasma, M9)",0.04686409162818006,0.03905299627126387,0.05501212808768662,nrmse_per_shot (test)
+"Ip NRMSE Transformer (temporal, plasma, M8)",0.10760210583078197,0.10191339065545411,0.11352594094795863,nrmse_per_shot (test)
+"Ip NRMSE Transformer (temporal, plasma, M9)",0.11599638496838957,0.10860602699209061,0.12379725824447871,nrmse_per_shot (test)
+"Ip NRMSE Heating+Profile (random, plasma, M5)",0.07336208725778715,0.06063702372512383,0.08646872707169388,nrmse_per_shot (test)
+"Ip NRMSE Heating+Profile (random, plasma, M6)",0.06241042580759092,0.05805060641815411,0.06734850738053316,nrmse_per_shot (test)
+"Ip NRMSE Heating+Profile (random, plasma, M7)",0.0690972545576544,0.05830069818339595,0.08366411740372641,nrmse_per_shot (test)
+"Ip NRMSE Heating+Profile (random, plasma, M8)",0.06301217590444655,0.05511985567076373,0.07280534551579931,nrmse_per_shot (test)
+"Ip NRMSE Heating+Profile (random, plasma, M9)",0.053054821613522755,0.045690288717138865,0.060143580694696094,nrmse_per_shot (test)
+"Ip NRMSE Heating+Profile (temporal, plasma, M8)",0.05849686945120861,0.054556766333811714,0.06279996643746283,nrmse_per_shot (test)
+"Ip NRMSE Heating+Profile (temporal, plasma, M9)",0.05774223946862963,0.05026663425927859,0.06603348508394276,nrmse_per_shot (test)
+distinct shots,889.0,,,dataset_summary.csv
+l_i median (10th-90th percentile range),0.9405547857284556,0.6304346513748176,1.4155268609523772,dataset_summary.csv
+"share of shots Transformer < ARX, Ip plasma (random)",0.94,,,nrmse_per_shot (test)
+"share of shots Transformer < ARX, Ip plasma (temporal)",0.15,,,nrmse_per_shot (test)
+"quench share of squared Ip error, min-max over models (random, val)",0.900322064390723,0.7663653130764548,0.9319679612697296,quench_share_*_val.csv
+"quench share of squared Ip error, min-max over models (temporal, val)",0.85628787744257,0.6318220168732639,0.9379665473088434,quench_share_*_val.csv
+"coil RMS error [kA] P4U Transformer (temporal, val)",0.2582698865222158,,,coil_rmse_temporal_val.csv
+"coil RMS error [kA] P4U ARX (temporal, val)",0.21422722151327622,,,coil_rmse_temporal_val.csv
+"coil RMS error [kA] P4L Transformer (temporal, val)",0.25847312556099244,,,coil_rmse_temporal_val.csv
+"coil RMS error [kA] P4L ARX (temporal, val)",0.21434031997705996,,,coil_rmse_temporal_val.csv
+"coil RMS error [kA] P5U Transformer (temporal, val)",0.2488521857054694,,,coil_rmse_temporal_val.csv
+"coil RMS error [kA] P5U ARX (temporal, val)",0.20986904934612863,,,coil_rmse_temporal_val.csv
+"coil RMS error [kA] P5L Transformer (temporal, val)",0.2486372622670582,,,coil_rmse_temporal_val.csv
+"coil RMS error [kA] P5L ARX (temporal, val)",0.20973553886884125,,,coil_rmse_temporal_val.csv
+"coil RMS error [kA] P4U Transformer (temporal, test)",0.4353493217743122,,,coil_rmse_temporal_test.csv
+"coil RMS error [kA] P4U ARX (temporal, test)",0.1413112931930189,,,coil_rmse_temporal_test.csv
+"coil RMS error [kA] P4L Transformer (temporal, test)",0.44129240293553873,,,coil_rmse_temporal_test.csv
+"coil RMS error [kA] P4L ARX (temporal, test)",0.14622082104505219,,,coil_rmse_temporal_test.csv
+"coil RMS error [kA] P5U Transformer (temporal, test)",0.6132489462545412,,,coil_rmse_temporal_test.csv
+"coil RMS error [kA] P5U ARX (temporal, test)",0.14309624622039738,,,coil_rmse_temporal_test.csv
+"coil RMS error [kA] P5L Transformer (temporal, test)",0.6243062157057824,,,coil_rmse_temporal_test.csv
+"coil RMS error [kA] P5L ARX (temporal, test)",0.15437586171729797,,,coil_rmse_temporal_test.csv
+"online: Heating NRMSE fixed -> adaptive (random, test)",0.0652975061110895,0.0676091299240484,0.0652975061110895,online_paired_test.csv
+"online: share of shots improved (random, test)",0.61,,,online_paired_test.csv
+"online: Heating NRMSE fixed -> adaptive (temporal, test)",0.0571844605761816,0.059717387181975,0.0571844605761816,online_paired_test.csv
+"online: share of shots improved (temporal, test)",0.72,,,online_paired_test.csv
+share of shots with lower R_hat when heated (test),0.5975609756097561,,,online_resistance_test.csv
+"online: Heating NRMSE fixed -> adaptive (random, val)",0.0653190055788027,0.0677197055885072,0.0653190055788027,online_paired_val.csv
+"online: share of shots improved (random, val)",0.66,,,online_paired_val.csv
+"online: Heating NRMSE fixed -> adaptive (temporal, val)",0.0687008758394926,0.0700328624439755,0.0687008758394926,online_paired_val.csv
+"online: share of shots improved (temporal, val)",0.62,,,online_paired_val.csv
+share of shots with lower R_hat when heated (val),0.6363636363636364,,,online_resistance_val.csv

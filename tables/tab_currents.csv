@@ -1,0 +1,18 @@
+signal,model,source,random_plasma,random_all,temporal_plasma,temporal_all
+ip,Mean,this work,0.8992,0.9032,0.6851,0.7176
+ip,Persistence,this work,0.143,0.2833,0.1253,0.2577
+ip,ARX,this work,0.0907,0.2294,0.088,0.1661
+ip,Coil-circuit,this work,0.1389,0.5275,0.1125,0.4779
+ip,Transformer,this work,0.0644,0.2223,0.1101,0.2165
+ip,Heating+Profile,this work,0.0651,0.2356,0.0583,0.2179
+ip,Mean,TokaMark (published),,0.979,,0.773
+ip,CNN,TokaMark (published),,0.282,,1.293
+ip,CNN+LSTM,TokaMark (published),,0.143,,0.235
+sol_current,Mean,this work,0.971,1.0381,0.9055,0.9649
+sol_current,Persistence,this work,0.1553,0.1544,0.14,0.1387
+sol_current,ARX,this work,0.0658,0.0711,0.025,0.0273
+sol_current,Coil-circuit,this work,0.0112,0.0267,0.0157,0.0227
+sol_current,Transformer,this work,0.0113,0.0275,0.0164,0.0247
+sol_current,Mean,TokaMark (published),,0.854,,0.853
+sol_current,CNN,TokaMark (published),,0.125,,1.045
+sol_current,CNN+LSTM,TokaMark (published),,0.088,,0.2

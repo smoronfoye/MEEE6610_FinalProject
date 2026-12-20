@@ -1,0 +1,401 @@
+model,signal,shot,rmse,nrmse,protocol
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,12255,13008.621270667476,0.043126024182202086,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,12255,12728.025834680933,0.04219579758047473,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,12439,36554.70165636443,0.12118570560280954,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,12439,37138.736254811156,0.12312189005247519,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,12549,23505.70320093594,0.07792582346516531,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,12549,22795.742083363555,0.07557216893961706,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,12666,29134.814735396623,0.09658738606341351,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,12666,28921.498400266577,0.09588020232457867,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,12685,30139.5072072158,0.09991813041624123,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,12685,30530.517145994407,0.1012144018445801,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,12981,27327.972134867174,0.09059736328831985,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,12981,27410.725312656825,0.09087170562424117,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,13024,20804.17871169075,0.06896976209418029,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,13024,20656.639583356242,0.06848064215717957,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,13424,10267.819845186144,0.03403975238640116,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,13424,9474.024469829877,0.0314081715415867,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,13771,22752.843071576248,0.0754299506536636,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,13771,23439.366163684535,0.07770590372016278,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,14057,21582.415987379656,0.07154976491481192,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,14057,15598.653182067656,0.05171246670517577,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,14557,17313.526395373076,0.057397593678099434,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,14557,17768.907605915512,0.0589072679694293,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,14798,17056.061299372395,0.05654404850023843,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,14798,16357.431300073029,0.05422795876118722,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15118,15478.59842829736,0.05131446263490888,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15118,15743.000106267596,0.05219100388556935,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15120,14976.540823348932,0.049650047324372795,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15120,15257.852028802032,0.05058264683639412,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15327,11646.826489274968,0.038611418564006815,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15327,11703.595004038474,0.03879961685877914,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15572,18483.693912985116,0.06127691890494377,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15572,18982.28234657369,0.06292983326047132,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15650,23843.563676901587,0.07904589443606515,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15650,21466.272107230103,0.07116472612555617,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15685,18839.7489075716,0.062457308124311266,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15685,19073.67752155813,0.06323282544115713,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15809,18454.554105932333,0.06118031496841003,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15809,18923.011991593794,0.06273334089521855,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15980,19906.77323986832,0.06599469430845568,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15980,18160.52602178452,0.06020555661367207,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,16037,24753.866206665676,0.08206371839257054,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,16037,19390.052156032223,0.06428166680974477,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,16268,20874.329464683917,0.06920232502356656,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,16268,18845.748285260088,0.062477197188793084,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,16370,20282.178795109012,0.06723923427288286,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,16370,19867.772683423278,0.06586540013458649,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,16698,16381.339899625558,0.054307220261772975,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,16698,16780.0405508106,0.055628987847030964,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,16804,21578.109413914157,0.07153548781445276,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,16804,21374.739941677304,0.07086127979539203,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,16943,18001.99325419207,0.059679990696530676,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,16943,17700.708405721314,0.05868117480432089,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17062,16059.76336526283,0.053241133617477565,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17062,15531.405850377248,0.05148952916303913,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17129,17802.388142300293,0.05901826223943844,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17129,17731.913750134918,0.05878462638537579,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17178,11854.659190219852,0.03930042302499544,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17178,11458.8526865761,0.037988250082725016,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17200,19178.533978396794,0.06358044430092676,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17200,18370.694481578208,0.060902304554196415,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17445,19008.88731613861,0.06301803373436862,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17445,19326.20088023742,0.06406998783111233,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17463,18041.28420700074,0.059810247588918584,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17463,17608.03855156804,0.05837395682264386,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17491,19594.56028658096,0.06495964969509394,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17491,19057.330337219548,0.06317863145299897,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17523,15266.049207273441,0.05060982202349723,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17523,15613.900801437536,0.051763015428824846,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17558,17651.09683785597,0.05851670313349885,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17558,18294.34392715581,0.060649188117962737,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17618,30748.674406818835,0.101937634161832,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17618,31629.951305988616,0.10485923269822033,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17938,20987.883383534343,0.0695787776043923,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17938,21738.119917684995,0.07206595270473191,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,18008,27474.243178449346,0.09108227928605933,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,18008,27150.961391986326,0.0900105394105887,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,18291,18246.352007121557,0.06049008588407618,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,18291,15848.42419441754,0.052540504549809054,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,18462,17207.615230850417,0.057046478264149415,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,18462,17466.479254774018,0.0579046611509711,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,18586,16297.797472327984,0.05403026141541168,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,18586,16037.457374365304,0.05316718506575643,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,18592,28776.792427452576,0.09540047483055458,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,18592,29153.29099211908,0.0966486383266342,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,18698,24881.476331736456,0.08248676993855608,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,18698,26603.129201324376,0.08819437274613606,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,18778,18600.9676754808,0.061665703466512234,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,18778,18007.409017191392,0.059697944968641004,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,18811,16715.57695272279,0.05541527890492537,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,18811,16518.3581407554,0.05476146148053245,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,19298,86479.03567877505,0.2866942550126996,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,19298,86601.35669797673,0.28709977217876376,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,19492,14216.780261034848,0.047131298280850255,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,19492,13850.449962416134,0.045916844497609834,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,19495,17368.935145379808,0.057581284097166674,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,19495,16391.856072195125,0.05434208335011286,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,20329,20730.971208039162,0.06872706546191565,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,20329,20447.08454307038,0.0677859278176017,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,20505,15433.6285455118,0.05116537902242384,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,20505,15621.275337906614,0.05178746340309366,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,20553,18374.1652080108,0.060913810664563334,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,20553,18589.53952737645,0.061627817007889815,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,20644,17236.254951070405,0.05714142431885267,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,20644,16055.079213229077,0.05322560477320748,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,20649,20050.868926042924,0.06647239858758089,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,20649,19465.38094252356,0.06453139589326928,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,20659,16517.09675292538,0.054757279742827215,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,20659,15760.920796053697,0.052250414339990045,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,20737,22270.017249559347,0.07382929231771497,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,20737,22598.746478403962,0.07491909148840158,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,20818,21024.390997836246,0.06969980720656607,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,20818,20942.021250923488,0.06942673601605864,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,21697,12337.96186823243,0.040902662228183805,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,21697,11576.293028905598,0.038377586887747416,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,21799,15454.36175754041,0.05123411351662706,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,21799,14386.482279816795,0.04769389236468765,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,21999,15818.711426449836,0.05244200114016758,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,21999,16923.250948937097,0.05610375722990724,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,22004,15791.493247814333,0.052351767762962804,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,22004,16358.319352613535,0.054230902822247955,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,22139,45012.84085551004,0.1492260265599027,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,22139,41649.31473489778,0.13807530537301785,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,22216,14721.882967027681,0.04880580867360496,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,22216,14834.343394758285,0.04917863612587208,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,23406,13867.765981766472,0.045974250355902135,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,23406,13794.14911972588,0.0457301966236485,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,23444,24473.745788230925,0.08113506656329596,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,23444,24759.503903617566,0.082082408417441,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,23472,17058.141738495244,0.056550945546901155,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,23472,17040.4611406953,0.056492331042534316,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,23492,9721.34897795735,0.03222809876495872,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,23492,9380.743109893117,0.03109892630331903,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,23496,20736.050725689416,0.06874390501750428,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,23496,20354.916795507852,0.06748037441363233,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,23534,18318.560215592912,0.060729469665023884,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,23534,16891.5170770255,0.05599855348087195,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,23698,20412.47120363849,0.06767117809260723,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,23698,20903.773565522726,0.06929993775118597,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,23820,20529.90875364649,0.0680605056405591,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,23820,20528.05084515731,0.06805434632476648,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,23936,21450.80715498413,0.07111345690258015,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,23936,21023.182897341216,0.06969580212639047,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,24046,23216.113437044234,0.07696577897615614,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,24046,23633.474214484395,0.07834940838668962,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,24213,26808.60066931906,0.08887554927615557,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,24213,23302.920323952374,0.07725356011960625,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,24679,27054.968300472752,0.08969230427253658,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,24679,27198.51011374558,0.09016817235890477,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,24692,32026.076177351726,0.10617246108931028,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,24692,29945.36447062161,0.09927451075978778,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,25859,12572.043727330882,0.04167868758137457,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,25859,11821.108221527698,0.03918919525865123,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,25956,13329.077456067222,0.04418839665914149,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,25956,12430.452914109987,0.041209287426823935,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26068,38907.38327432516,0.12898528729852532,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26068,26876.78579342029,0.08910159577637052,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26109,14883.41925887819,0.049341331838104845,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26109,13955.377268060163,0.046264698234483634,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26127,26057.404563913904,0.08638519301677801,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26127,26086.851850113093,0.08648281630446569,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26405,17470.569107230756,0.0579182197804585,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26405,12664.599795606635,0.04198552834148418,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26411,26358.41707429886,0.08738310605705371,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26411,25774.403024239975,0.08544698972915535,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26478,21851.063302272858,0.07244038124974143,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26478,20263.944471237202,0.06717878406252775,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26550,24586.194856266127,0.08150785635603802,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26550,21251.96129819713,0.07045424551884473,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26623,18852.35297274904,0.06249909296901744,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26623,19035.176051293343,0.0631051858317672,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26646,16001.907798410473,0.053049331540744364,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26646,16143.937078647692,0.05352018529585386,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26808,14037.578523482065,0.046537210844034796,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26808,12311.363541211354,0.04081448377556765,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26950,20702.435637366387,0.06863246468253391,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26950,21442.46157538715,0.07108578973785722,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27276,17412.09487199726,0.057724366701777385,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27276,17244.51395853933,0.05716880448070187,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27335,16222.317398611773,0.05378003078630576,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27335,12256.219015538576,0.04063166930982233,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27408,15833.107155509993,0.05248972568734682,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27408,16554.92278736024,0.05488268015550837,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27530,20764.224496539588,0.06883730636248217,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27530,22543.28820232999,0.07473523688111415,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28153,16381.089042558637,0.05430638862345334,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28153,16238.074770477957,0.053832269435276296,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28816,13112.167692786505,0.04346930003068534,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28816,12179.373326428155,0.040376911409048734,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29266,16353.620654813061,0.05421532575602765,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29266,16013.745743578735,0.05308857655364555,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29517,19939.738705283824,0.06610398102140598,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29517,18869.37691804437,0.06255553054692882,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29552,16715.612061194763,0.05541539529610778,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29552,12101.69558364112,0.04011939509397189,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,30013,16277.473602038559,0.053962883966000186,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,30013,12074.40366859978,0.04002891726672471,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,30052,21771.017856296075,0.07217501555363544,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,30052,22121.02065740616,0.07333534061425867,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,30095,11124.335848711586,0.03687926390049,random
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,30095,11348.049812271918,0.037620917731565374,random
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,25618,38051.271140487836,0.12568973133233158,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,25618,36872.33760956805,0.1217955161243062,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,25683,18841.346637538663,0.06223612840864486,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,25683,17569.43592572703,0.058034793976055675,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,25698,21787.9829472606,0.07196936241114749,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,25698,19993.46152021876,0.06604175712294977,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,25699,25167.02677448173,0.08313091097638557,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,25699,23682.552658463424,0.07822744396412036,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,25757,25901.573276448973,0.08555724128589079,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,25757,25579.341384587206,0.08449285529559676,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,25800,17872.463878131446,0.059035746133035555,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,25800,17771.330033760518,0.05870168408079409,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,25858,13549.096370453846,0.04475493804952503,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,25858,12735.245703592918,0.04206665278082224,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,25945,17162.353376139523,0.056690132030365985,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,25945,16530.42679695489,0.05460277253937218,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,25947,13216.271349842853,0.04365556117807114,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,25947,13371.707080114911,0.04416899146809243,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,25984,14753.478061268563,0.048733212798381165,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,25984,14987.212063178624,0.049505275413447056,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26020,15726.175288394876,0.051946194900708974,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26020,15716.963106630616,0.051915765519081766,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26048,16062.122585721912,0.05305588517588954,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26048,15258.220746971143,0.050400462555260206,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26259,26906.97137562448,0.08887823985387151,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26259,26128.448583057623,0.08630664847989225,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26275,16291.893662094291,0.05381485758315968,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26275,16635.112399112084,0.05494856664335681,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26323,21554.02841928146,0.07119657136148419,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26323,20055.564225665392,0.06624689277620506,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26375,14697.154763624123,0.04854716749853971,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26375,12359.148544186208,0.04082434077641764,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26467,14056.01087498427,0.046429361688295326,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26467,13087.003562423288,0.04322856799272648,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26478,22908.360403645893,0.07567015708273551,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26478,21259.052457808753,0.07022221628120012,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26513,18277.452068890583,0.06037349006020546,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26513,17001.561797397386,0.056159010474453055,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26529,23254.295527259437,0.0768128388235076,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26529,24252.600070271255,0.0801104061856,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26537,12153.201626044602,0.040144063560070005,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26537,12129.340236966555,0.04006524538941381,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26580,13132.909147490407,0.04338020184044833,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26580,12547.67005130409,0.04144705893719941,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26587,14045.854665482932,0.046395814024700464,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26587,14633.189251506123,0.048335878682379985,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26614,16418.69826590485,0.054233714459867105,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26614,16543.67417023997,0.05464653083545941,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26753,18506.256720200618,0.06112927020338565,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26753,17711.29416477174,0.05850337553505215,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26766,10583.905462290555,0.034960415096005164,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26766,10223.789195365871,0.033770890660118326,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26820,13935.667745760775,0.04603184814600269,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26820,13574.50672060546,0.04483887269843137,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26823,10613.82112216457,0.0350592315386494,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26823,10124.956795603108,0.03344443066546407,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26827,22642.75350627757,0.07479281294758212,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26827,21621.952397971687,0.07142093565672882,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26828,25962.532519095876,0.08575859988971307,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26828,26426.792174929455,0.08729212740827405,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26884,21832.77164688237,0.07211730699889597,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26884,21327.80325782012,0.07044931170596025,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26936,18180.9886257431,0.06005485512662244,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26936,17869.153178332515,0.05902481033625985,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26977,29490.17963506713,0.09741101004454546,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26977,29176.588225629668,0.0963751650170614,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27061,11789.613549316018,0.038943071154036314,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27061,11158.896718370284,0.03685970766439988,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27121,17044.975679025858,0.05630241380775643,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27121,12176.403590657417,0.04022070354110507,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27202,15753.828221889484,0.05203753717857022,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27202,15896.751904491994,0.05250963807635659,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27208,13639.735112860788,0.04505433301952137,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27208,10741.177055415592,0.03547990954897918,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27240,20619.598748648554,0.06810999341728931,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27240,20853.015597188343,0.06888100842157359,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27331,12498.18124308278,0.0412835891023461,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27331,12527.772785654974,0.04138133493117469,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27351,14972.597785437898,0.04945700200265701,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27351,14392.13668772308,0.04753964162982532,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27373,13603.886573113505,0.04493591927946899,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27373,12128.619441994031,0.040062864482712755,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27380,15476.789042400811,0.05112243029791177,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27380,15861.523623368194,0.05239327315458033,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27392,16248.134628510663,0.05367031415505232,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27392,16195.116421195144,0.05349518612296619,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27489,15345.734737386363,0.050689535945279106,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27489,15975.9324521239,0.05277118470700284,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27494,10504.03358266506,0.03469658487981943,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27494,10173.6235734544,0.03360518519611708,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27499,21437.78645593467,0.07081260465801564,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27499,22730.819812786238,0.07508371073030369,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27500,18711.1525742356,0.06180607557868264,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27500,14226.186301374322,0.04699147966704458,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27564,17135.261988120325,0.05660064463140417,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27564,17026.87162160234,0.05624261306929526,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27589,16078.79621429089,0.053110960967902694,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27589,16416.813406181496,0.054227488452032756,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27602,14958.264560405689,0.04940965695610725,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27602,15790.737262733293,0.05215945393163386,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27608,41530.99696518007,0.1371838494237078,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27608,36475.89793925968,0.12048600939412188,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27610,17813.38823946523,0.05884060938911895,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27610,17495.446679487235,0.05779039508470126,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27641,20880.52796342148,0.0689718863821913,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27641,20756.12205241488,0.06856095279017432,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27688,17587.95127214014,0.058095953271039454,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27688,15258.581894136665,0.05040165548492708,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27689,18900.890093287653,0.06243281043085794,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27689,17752.50336432657,0.05863949643365088,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27698,16804.795439937538,0.05550905818999298,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27698,15957.899009153598,0.05271161721992558,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27711,23297.485178026047,0.07695550148466154,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27711,21147.856580317817,0.06985491764574857,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27775,15871.821118378028,0.05242728750790912,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27775,15216.668832271378,0.0502632096110504,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27781,20194.42578166106,0.06670557578842416,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27781,18077.237187463965,0.05971214672262455,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27802,26765.3817956496,0.0884105457208478,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27802,27224.18376774031,0.08992604559452919,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27849,12907.696982271118,0.0426362882814328,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27849,10691.563430694427,0.03531602742429002,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27855,15727.936981080391,0.05195201406715719,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27855,12645.778181843722,0.04177112654912007,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27858,14414.744909368892,0.04761432037824538,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27858,14615.255840936221,0.04827664161910078,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28054,14350.837727023483,0.04740322423510881,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28054,10839.484772990658,0.03580463643035679,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28084,13363.262689768499,0.04414109823030841,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28084,12512.6520441956,0.041331388585767265,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28086,18836.200920373183,0.06221913124169994,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28086,17534.261982678025,0.057918608542055175,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28101,14162.062904069571,0.04677966932962921,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28101,15055.050192548768,0.049729356133987004,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28119,18168.447684483424,0.06001343029401268,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28119,18337.057982669172,0.060570378391767064,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28243,15631.26493384395,0.0516326900792769,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28243,13376.716589711892,0.044185538718591016,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28260,29445.57545009947,0.09726367493965017,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28260,29998.838882070966,0.09909119686037016,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28632,35738.07596316679,0.1180488596441486,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28632,35764.74621147303,0.11813695594799614,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28647,22314.421420347044,0.0737082769930268,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28647,21763.36252824562,0.07188803703728923,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28744,16952.85125835799,0.05599811139325521,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28744,15367.409475712318,0.050761131241710326,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28834,12118.2128220742,0.040028489671501535,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28834,12005.203566171764,0.03965520114297902,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28861,23752.44470983946,0.07845830913357255,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28861,24051.583303385687,0.07944641408583919,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28867,18793.343684440628,0.062077566602502444,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28867,19061.419064400572,0.06296306454972152,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29261,13473.453222680315,0.044505076043977715,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29261,13164.283552994297,0.04348383676459938,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29410,15988.884407085228,0.05281396718681297,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29410,15612.29368551815,0.0515700248638021,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29417,20108.043966514626,0.06642024216323018,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29417,19839.091427976782,0.06553184681409292,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29430,29132.556353496842,0.09622972035745986,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29430,30572.236011538673,0.1009852237611651,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29520,16052.856625107932,0.05302527815370078,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29520,14782.450726325264,0.048828914370964996,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29564,12526.359982362175,0.041376668204913654,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29564,12581.071234192177,0.04155738864702397,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29567,12086.6598694904,0.03992426497639589,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29567,12589.876732032511,0.04158647468343292,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29633,19697.891946787095,0.06506544124279225,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29633,19672.74937165753,0.06498239109970057,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29641,11970.219344082878,0.03953964238913377,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29641,11847.922010746433,0.039135673782856054,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29643,12111.279861350067,0.0400055889392885,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29643,12132.388710666284,0.04007531500939781,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29646,11304.26428059783,0.03733988110652636,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29646,11079.570051680077,0.03659767837799392,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29747,32756.247561071228,0.10819938025738186,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29747,30684.650217258975,0.10135654673912176,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29762,27257.98713396685,0.09003770378338326,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29762,22315.768010873126,0.0737127250074128,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29843,14433.081995354114,0.047674890849134274,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29843,14512.416046470496,0.04793694452753856,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29915,15969.71073651143,0.052750633336698535,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29915,14346.377687197066,0.04738849197543096,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29946,13135.950089617232,0.04339024658238367,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29946,12855.648964752792,0.04246436494898734,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29983,12997.094318977977,0.04293158268016724,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29983,11319.579228663635,0.03739046894893123,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29994,12660.973479154543,0.041821319165010896,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29994,11731.142404529803,0.03874993115480371,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,30040,12518.307536316252,0.04135006962489924,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,30040,11949.338800461208,0.039470670451029755,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,30074,14766.698899023197,0.04877688344316024,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,30074,13246.891540253622,0.04375670480325687,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,30252,25937.381512378182,0.08567552189567147,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,30252,22854.532145368314,0.07549235331644301,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,30279,12610.968612482666,0.04165614470253125,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,30279,11666.291017820526,0.03853571614627158,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,30313,12410.803364193414,0.04099496531152857,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,30313,12227.722225109417,0.04039021759893508,temporal
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,30343,20294.4081001621,0.06703583415755938,temporal
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,30343,19603.71750901329,0.06475436727791836,temporal

@@ -1,0 +1,45 @@
+{
+  "B: linear circuit": {
+    "n_train_rows": [
+      319590,
+      221546
+    ],
+    "slowest_tau_ms": 2245.655067337407,
+    "fastest_tau_ms": 167.84397082945998
+  },
+  "A+B: transformer circuit + NBI": {
+    "m_solenoid": -22.724077325197815,
+    "m_coils": [
+      -2.9964,
+      0.2756,
+      -2.5969,
+      -1.5857,
+      -26.7049,
+      15.1123,
+      -4.3828,
+      -2.4681,
+      -0.9092,
+      -40.4261
+    ],
+    "r_per_s": 1.1233707315938841,
+    "beta_nbi": [
+      3.6103564554168064,
+      -0.06784975271275677
+    ]
+  },
+  "A0: plasma circuit (constant L_p, R_p), measured V_loop": {
+    "L_p_uH": 0.5441815310435676,
+    "R_p_uOhm": 1.642722443582982,
+    "tau_LR_ms": 331.26809289622906
+  },
+  "A1: plasma circuit (+ NBI-dependent resistance), measured V_loop": {
+    "L_p_uH": 0.5340768273096508,
+    "R_p_uOhm": 2.159368575331362,
+    "tau_LR_ms": 247.33009149570262
+  },
+  "A2: plasma circuit (+ NBI + l_i-dependent inductance), measured V_loop": {
+    "L_p_uH": 0.5447072409537683,
+    "R_p_uOhm": 2.220311892900509,
+    "tau_LR_ms": 245.3291551945835
+  }
+}

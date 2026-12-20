@@ -1,0 +1,10 @@
+budget_V_per_ms,controller,nominal_rms_err_kA,nominal_pct_adaptive_better,drift_rms_err_kA,drift_pct_adaptive_better,step_rms_err_kA,step_pct_adaptive_better
+0.25,Adaptive,14.788,,15.461,,15.487,
+0.25,Fixed-parameter,17.33,91,23.888,98,22.415,98
+0.25,PID,15.392,58,15.387,47,15.471,49
+0.5,Adaptive,7.952,,8.158,,8.138,
+0.5,Fixed-parameter,8.556,96,10.021,98,9.685,97
+0.5,PID,7.785,25,7.8,18,7.813,21
+1.0,Adaptive,5.283,,5.32,,5.319,
+1.0,Fixed-parameter,5.435,98,5.767,97,5.691,97
+1.0,PID,5.157,19,5.183,17,5.182,16

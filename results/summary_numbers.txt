@@ -1,0 +1,70 @@
+                                                             quantity    value  ci_lo  ci_hi                      source
+                                Ip NRMSE Persistence (random, plasma)   0.1430 0.1356 0.1506       nrmse_per_shot (test)
+                                        Ip NRMSE ARX (random, plasma)   0.0907 0.0853 0.0963       nrmse_per_shot (test)
+                                Ip NRMSE Transformer (random, plasma)   0.0644 0.0592 0.0710       nrmse_per_shot (test)
+                            Ip NRMSE Heating+Profile (random, plasma)   0.0651 0.0607 0.0703       nrmse_per_shot (test)
+                                   Ip NRMSE Persistence (random, all)   0.2833 0.2621 0.3051       nrmse_per_shot (test)
+                                           Ip NRMSE ARX (random, all)   0.2294 0.2070 0.2519       nrmse_per_shot (test)
+                                   Ip NRMSE Transformer (random, all)   0.2223 0.1989 0.2474       nrmse_per_shot (test)
+                               Ip NRMSE Heating+Profile (random, all)   0.2356 0.2111 0.2606       nrmse_per_shot (test)
+                              Ip NRMSE Persistence (temporal, plasma)   0.1253 0.1197 0.1313       nrmse_per_shot (test)
+                                      Ip NRMSE ARX (temporal, plasma)   0.0880 0.0829 0.0938       nrmse_per_shot (test)
+                              Ip NRMSE Transformer (temporal, plasma)   0.1101 0.1053 0.1148       nrmse_per_shot (test)
+                          Ip NRMSE Heating+Profile (temporal, plasma)   0.0583 0.0549 0.0620       nrmse_per_shot (test)
+                                 Ip NRMSE Persistence (temporal, all)   0.2577 0.2365 0.2797       nrmse_per_shot (test)
+                                         Ip NRMSE ARX (temporal, all)   0.1661 0.1505 0.1820       nrmse_per_shot (test)
+                                 Ip NRMSE Transformer (temporal, all)   0.2165 0.1959 0.2381       nrmse_per_shot (test)
+                             Ip NRMSE Heating+Profile (temporal, all)   0.2179 0.1946 0.2427       nrmse_per_shot (test)
+                                    Ip NRMSE ARX (random, plasma, M5)   0.1055 0.0854 0.1262       nrmse_per_shot (test)
+                                    Ip NRMSE ARX (random, plasma, M6)   0.0957 0.0891 0.1035       nrmse_per_shot (test)
+                                    Ip NRMSE ARX (random, plasma, M7)   0.0910 0.0810 0.1023       nrmse_per_shot (test)
+                                    Ip NRMSE ARX (random, plasma, M8)   0.0789 0.0690 0.0886       nrmse_per_shot (test)
+                                    Ip NRMSE ARX (random, plasma, M9)   0.0714 0.0551 0.0902       nrmse_per_shot (test)
+                                  Ip NRMSE ARX (temporal, plasma, M8)   0.0889 0.0825 0.0965       nrmse_per_shot (test)
+                                  Ip NRMSE ARX (temporal, plasma, M9)   0.0859 0.0787 0.0939       nrmse_per_shot (test)
+                            Ip NRMSE Transformer (random, plasma, M5)   0.0740 0.0574 0.0908       nrmse_per_shot (test)
+                            Ip NRMSE Transformer (random, plasma, M6)   0.0626 0.0596 0.0659       nrmse_per_shot (test)
+                            Ip NRMSE Transformer (random, plasma, M7)   0.0713 0.0582 0.0915       nrmse_per_shot (test)
+                            Ip NRMSE Transformer (random, plasma, M8)   0.0573 0.0486 0.0675       nrmse_per_shot (test)
+                            Ip NRMSE Transformer (random, plasma, M9)   0.0469 0.0391 0.0550       nrmse_per_shot (test)
+                          Ip NRMSE Transformer (temporal, plasma, M8)   0.1076 0.1019 0.1135       nrmse_per_shot (test)
+                          Ip NRMSE Transformer (temporal, plasma, M9)   0.1160 0.1086 0.1238       nrmse_per_shot (test)
+                        Ip NRMSE Heating+Profile (random, plasma, M5)   0.0734 0.0606 0.0865       nrmse_per_shot (test)
+                        Ip NRMSE Heating+Profile (random, plasma, M6)   0.0624 0.0581 0.0673       nrmse_per_shot (test)
+                        Ip NRMSE Heating+Profile (random, plasma, M7)   0.0691 0.0583 0.0837       nrmse_per_shot (test)
+                        Ip NRMSE Heating+Profile (random, plasma, M8)   0.0630 0.0551 0.0728       nrmse_per_shot (test)
+                        Ip NRMSE Heating+Profile (random, plasma, M9)   0.0531 0.0457 0.0601       nrmse_per_shot (test)
+                      Ip NRMSE Heating+Profile (temporal, plasma, M8)   0.0585 0.0546 0.0628       nrmse_per_shot (test)
+                      Ip NRMSE Heating+Profile (temporal, plasma, M9)   0.0577 0.0503 0.0660       nrmse_per_shot (test)
+                                                       distinct shots 889.0000    NaN    NaN         dataset_summary.csv
+                              l_i median (10th-90th percentile range)   0.9406 0.6304 1.4155         dataset_summary.csv
+                 share of shots Transformer < ARX, Ip plasma (random)   0.9400    NaN    NaN       nrmse_per_shot (test)
+               share of shots Transformer < ARX, Ip plasma (temporal)   0.1500    NaN    NaN       nrmse_per_shot (test)
+  quench share of squared Ip error, min-max over models (random, val)   0.9003 0.7664 0.9320      quench_share_*_val.csv
+quench share of squared Ip error, min-max over models (temporal, val)   0.8563 0.6318 0.9380      quench_share_*_val.csv
+                  coil RMS error [kA] P4U Transformer (temporal, val)   0.2583    NaN    NaN  coil_rmse_temporal_val.csv
+                          coil RMS error [kA] P4U ARX (temporal, val)   0.2142    NaN    NaN  coil_rmse_temporal_val.csv
+                  coil RMS error [kA] P4L Transformer (temporal, val)   0.2585    NaN    NaN  coil_rmse_temporal_val.csv
+                          coil RMS error [kA] P4L ARX (temporal, val)   0.2143    NaN    NaN  coil_rmse_temporal_val.csv
+                  coil RMS error [kA] P5U Transformer (temporal, val)   0.2489    NaN    NaN  coil_rmse_temporal_val.csv
+                          coil RMS error [kA] P5U ARX (temporal, val)   0.2099    NaN    NaN  coil_rmse_temporal_val.csv
+                  coil RMS error [kA] P5L Transformer (temporal, val)   0.2486    NaN    NaN  coil_rmse_temporal_val.csv
+                          coil RMS error [kA] P5L ARX (temporal, val)   0.2097    NaN    NaN  coil_rmse_temporal_val.csv
+                 coil RMS error [kA] P4U Transformer (temporal, test)   0.4353    NaN    NaN coil_rmse_temporal_test.csv
+                         coil RMS error [kA] P4U ARX (temporal, test)   0.1413    NaN    NaN coil_rmse_temporal_test.csv
+                 coil RMS error [kA] P4L Transformer (temporal, test)   0.4413    NaN    NaN coil_rmse_temporal_test.csv
+                         coil RMS error [kA] P4L ARX (temporal, test)   0.1462    NaN    NaN coil_rmse_temporal_test.csv
+                 coil RMS error [kA] P5U Transformer (temporal, test)   0.6132    NaN    NaN coil_rmse_temporal_test.csv
+                         coil RMS error [kA] P5U ARX (temporal, test)   0.1431    NaN    NaN coil_rmse_temporal_test.csv
+                 coil RMS error [kA] P5L Transformer (temporal, test)   0.6243    NaN    NaN coil_rmse_temporal_test.csv
+                         coil RMS error [kA] P5L ARX (temporal, test)   0.1544    NaN    NaN coil_rmse_temporal_test.csv
+               online: Heating NRMSE fixed -> adaptive (random, test)   0.0653 0.0676 0.0653      online_paired_test.csv
+                       online: share of shots improved (random, test)   0.6100    NaN    NaN      online_paired_test.csv
+             online: Heating NRMSE fixed -> adaptive (temporal, test)   0.0572 0.0597 0.0572      online_paired_test.csv
+                     online: share of shots improved (temporal, test)   0.7200    NaN    NaN      online_paired_test.csv
+                   share of shots with lower R_hat when heated (test)   0.5976    NaN    NaN  online_resistance_test.csv
+                online: Heating NRMSE fixed -> adaptive (random, val)   0.0653 0.0677 0.0653       online_paired_val.csv
+                        online: share of shots improved (random, val)   0.6600    NaN    NaN       online_paired_val.csv
+              online: Heating NRMSE fixed -> adaptive (temporal, val)   0.0687 0.0700 0.0687       online_paired_val.csv
+                      online: share of shots improved (temporal, val)   0.6200    NaN    NaN       online_paired_val.csv
+                    share of shots with lower R_hat when heated (val)   0.6364    NaN    NaN   online_resistance_val.csv
